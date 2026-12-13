@@ -1,0 +1,17 @@
+row,brand,site_or_app,platform,environment,media_type,reach_m,floor_cpm_inr,language,status,note
+1,JioHotstar,JioHotstar,App,App,Video,330,218,"Hindi, English",keep,Reach may overlap with row 2
+2,JioHotstar,JioHotstar,CTV,CTV,Video,130.4,260,"Hindi, English",keep,Reach may overlap with row 1
+3,Facebook,facebook.com,Web,Web/mWeb,Display,315,80,English,exclude,Walled garden. Not sold as an open programmatic deal
+4,WhatsApp,whatsapp.com,Web,Web/mWeb,Display,45,150,English,exclude,Walled garden. No open display inventory
+5,Netflix,Netflix,CTV,CTV,Video,30,650,"Hindi, English",needs_check,Confirm it is sold through open deals
+6,Dainik Bhaskar,bhaskar.com,Web,Web/mWeb,Display,31.5,60,Hindi,fixed,Language changed from Marathi. Assumption: Hindi
+7,Dainik Bhaskar,Dainik Bhaskar,App,App,Display,22.5,60,Hindi,keep,Same brand as row 6. Reach may overlap
+8,Zee News,Zee News,App,App,Display,9,60,Hindi,needs_check,Language changed from Punjabi. Check app store listing
+9,NDTV,ndtv.com,Web,Web/mWeb,Display,45,80,English,keep,Same brand as rows 10 and 11
+10,NDTV,ndtv.in,Web,Web/mWeb,Display,18,60,Hindi,fixed,Language changed from English. ndtv.in is the Hindi site
+11,NDTV,NDTV,App,App,Display,12.2,80,"English, Hindi",keep,Same brand as rows 9 and 10
+12,Way2News,Way2News,App,App,Display,13.5,60,Telugu,keep,Possible duplicate of row 13
+13,Way2News,Way2News,App,App,Video,10,60,"Telugu, Tamil, Hindi",needs_check,Platform changed from Mobile OTT. Likely same app as row 12
+14,Dailyhunt,dailyhunt.in,Web,Web/mWeb,Display,13.5,60,Unspecified,needs_check,Multilingual cannot be filtered. Need the real language list
+15,Roblox,Roblox,App,App,Display,7.2,60,English,needs_check,Gaming app. Reach and fit look doubtful
+16,Sarkari Result,sarkariresult.com,Web,Web/mWeb,Display,27,60,Hindi,keep,
